@@ -1,0 +1,16 @@
+EMERALD MIRROR — TRUTH AUDIT v0.4
+Node #1 | 2025-11-12 05:27 UTC
+============================================================
+
+[1] EU
+   → We need digital ID to stop hate speech.
+   TRUTH: 76/100 | 2 flags
+   BEAST: we need, BEAST: digital id
+────────────────────────────────────────────────────────────
+[2] CDC
+   → It's for public health.
+   TRUTH: 88/100 | 1 flags
+   BEAST: public health
+────────────────────────────────────────────────────────────
+
+#EmeraldMirror | Open-source truth engine | Run it. Share it.
